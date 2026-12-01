@@ -10,11 +10,14 @@ _Updated automatically from `data/recent_jobs.csv`._
 |---|---|---|---:|---|
 | [Search Manager E-commerce Supermercados 💻🛒](https://cencosud.csod.com/ux/ats/careersite/5/home/requisition/15566?c=cencosud) | cencosud | Santiago, REGION METROPOLITANA, CL | 0.5699 | 2026-11-25 |
 | [Product Manager Marketing Digital](https://falabella.airavirtual.com/offer/631683/detail) | Falabella Retail | Las Condes, Metropolitana, Chile | 0.5551 | 2026-11-25 |
+| [Experience Expert T&B - Marketplace](https://mercadolibre.eightfold.ai/careers/job/45833996) | mercadolibre | Sudeste,Chile | 0.5519 | 2026-12-01 |
 | [KAM Marketplace](https://postulawalmartchile.cl/vacantes/4571939) | Walmart Chile | Quilicura, Metropolitana | 0.5477 | 2026-11-25 |
 | [Subgerente Marketing Digital Paris.cl](https://cencosud.csod.com/ux/ats/careersite/5/home/requisition/15545?c=cencosud) | cencosud | Santiago, REGION METROPOLITANA, CL | 0.5474 | 2026-11-25 |
 | [Product Manager Experience Optimization and Search DX](https://postulawalmartchile.cl/vacantes/4544868) | Walmart Chile | Huechuraba, Metropolitana | 0.5333 | 2026-11-25 |
+| [Product Manager eCommerce Frutas y Verduras](https://postulawalmartchile.cl/vacantes/4541216) | Walmart Chile | Huechuraba, Metropolitana | 0.5316 | 2026-11-25 |
 | [Product Analyst](https://falabella.airavirtual.com/offer/631462/detail) | Banco Falabella | Santiago, Metropolitana, Chile | 0.5308 | 2026-11-25 |
 | [Business Analyst Producto CencosudMedia](https://cencosud.csod.com/ux/ats/careersite/5/home/requisition/15557?c=cencosud) | cencosud | Santiago, REGION METROPOLITANA, CL | 0.5291 | 2026-11-25 |
+| [Consumer Marketing Manager](https://pf.trabajando.cl/trabajo-empleo/consumer-marketing-manager/trabajo/6156453) | PF Alimentos | Huechuraba, Metropolitana de Santiago | 0.5290 | 2026-12-01 |
 | [Product Manager Instore Ecommerce Experience](https://postulawalmartchile.cl/vacantes/4544576) | Walmart Chile | Huechuraba, Metropolitana | 0.5287 | 2026-11-25 |
 | [Agency Partner Sr. Executive ](https://jobs.smartrecruiters.com/DeliveryHero/744000156348745) | PedidosYa | Santiago | 0.5275 | 2026-11-26 |
 | [Analista Senior de Generación de Demanda - Marketing](https://mercadolibre.eightfold.ai/careers/job/45751890) | mercadolibre | Región Metropolitana de Santiago,Chile | 0.5272 | 2026-11-26 |
@@ -27,12 +30,9 @@ _Updated automatically from `data/recent_jobs.csv`._
 | [Product Manager Branding](https://falabella.airavirtual.com/offer/629037/detail) | Tottus | Santiago, Metropolitana, Chile | 0.5085 | 2026-11-25 |
 | [Product Manager Ecommerce Junior](https://postulawalmartchile.cl/vacantes/4541601) | Walmart Chile | Huechuraba, Metropolitana | 0.5085 | 2026-11-25 |
 | [Analista Experiencia Clientes - CencoMalls](https://cencosud.csod.com/ux/ats/careersite/5/home/requisition/15368?c=cencosud) | cencosud | Santiago, REGION METROPOLITANA, CL | 0.5047 | 2026-11-25 |
-| [Senior Product Owner](https://falabella.airavirtual.com/offer/626458/detail) | Falabella Corporativo | Santiago, Metropolitana, Chile | 0.5044 | 2026-11-25 |
 | [Product Analyst](https://falabella.airavirtual.com/offer/627772/detail) | Falabella Retail | Las Condes, Metropolitana, Chile | 0.5044 | 2026-11-25 |
+| [Senior Product Owner](https://falabella.airavirtual.com/offer/626458/detail) | Falabella Corporativo | Santiago, Metropolitana, Chile | 0.5044 | 2026-11-25 |
 | [Diseñador Marketing Digital](https://ripley.csod.com/ux/ats/careersite/4/home/requisition/35408?c=ripley) | Ripley | nan | 0.5009 | 2026-11-25 |
-| [Product Analyst](https://falabella.airavirtual.com/offer/630755/detail) | Falabella Corporativo | Santiago, Metropolitana, Chile | 0.4978 | 2026-11-26 |
-| [Product Analyst](https://falabella.airavirtual.com/offer/626859/detail) | Falabella Retail | Santiago, Metropolitana, Chile | 0.4968 | 2026-11-25 |
-| [Product Manager Marketing](https://smu.trabajando.cl/trabajo-empleo/product-manager-marketing/trabajo/6149029) | SMU | Las Condes, Metropolitana de Santiago | 0.4966 | 2026-11-25 |
 
 # About
 
