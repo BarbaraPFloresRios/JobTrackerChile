@@ -14,25 +14,25 @@ _Updated automatically from `data/recent_jobs.csv`._
 | [Business Analyst Producto Digital (Checkout)](https://cencosud.csod.com/ux/ats/careersite/5/home/requisition/15629?c=cencosud) | cencosud | Santiago, REGION METROPOLITANA, CL | 0.5212 | 2026-12-03 |
 | [Marketing Trainee (Winnership)](https://www.beiersdorf.com/career/jobs/d8caf719d5bfefa20a1fc6735e550c41) | Beiersdorf S.A. | Santiago de Chile | 0.5099 | 2026-12-02 |
 | [Project Manager Digital Senior](https://postulawalmartchile.cl/vacantes/4577889) | Walmart Chile | Huechuraba, Metropolitana | 0.5001 | 2026-12-01 |
-| [Product Manager Jr Ecommerce Easy](https://cencosud.csod.com/ux/ats/careersite/5/home/requisition/15609?c=cencosud) | cencosud | Santiago, REGION METROPOLITANA, CL | 0.4901 | 2026-11-27 |
 | [Product Owner](https://falabella.airavirtual.com/offer/632853/detail) | Falabella Corporativo | Las Condes, Metropolitana, Chile | 0.4889 | 2026-12-01 |
-| [Especialista de Promociones y Alianzas - Marketplace](https://mercadolibre.eightfold.ai/careers/job/45794725) | mercadolibre | Santiago,Chile | 0.4734 | 2026-11-27 |
 | [Data Architect Associate](https://www.amazon.jobs/en/jobs/10618935/data-architect-associate) | amazon | CL, RM, Comuna De Providencia | 0.4728 | 2026-12-03 |
 | [SEO/GEO Manager](https://falabella.airavirtual.com/offer/633013/detail) | Seguros Falabella | Las Condes, Metropolitana, Chile | 0.4600 | 2026-12-03 |
-| [Category Manager Paris - Calzado Mujer](https://cencosud.csod.com/ux/ats/careersite/5/home/requisition/15608?c=cencosud) | cencosud | Santiago, REGION METROPOLITANA, CL | 0.4442 | 2026-11-27 |
 | [Shopper Marketing Manager Pacífico](https://wd3.myworkdaysite.com/recruiting/mdlz/External/job/Miraflores-Lima-Peru/Shopper-Marketing-Manager-Pacfico_R-183538) | Mondelez | Miraflores, Lima, Peru | 0.4425 | 2026-12-01 |
 | [Ejecutivo de Servicio al Cliente - Back Office (plazo fijo)](https://cencosud.csod.com/ux/ats/careersite/5/home/requisition/15614?c=cencosud) | cencosud | Santiago, REGION METROPOLITANA, CL | 0.4360 | 2026-12-01 |
 | [KAM Sellers Elite](https://falabella.airavirtual.com/offer/632533/detail) | Falabella Retail | Las Condes, Metropolitana, Chile | 0.4359 | 2026-12-01 |
 | [Business Analyst Revenue Growth](https://cencosud.csod.com/ux/ats/careersite/5/home/requisition/15628?c=cencosud) | cencosud | Santiago, REGION METROPOLITANA, CL | 0.4335 | 2026-12-03 |
 | [Product Manager Jr Easy](https://cencosud.csod.com/ux/ats/careersite/5/home/requisition/15638?c=cencosud) | cencosud | Santiago, REGION METROPOLITANA, CL | 0.4333 | 2026-12-03 |
 | [Sales Controlling Jr Analyst](https://www.beiersdorf.com/career/jobs/8b3ad8d145880865dab889b55f71e6d9) | Beiersdorf S.A. | Santiago de Chile | 0.4254 | 2026-12-03 |
-| [Category Manager Senior](https://falabella.airavirtual.com/offer/632442/detail) | Falabella Corporativo | Las Condes, Metropolitana, Chile | 0.4217 | 2026-11-27 |
+| [Supervisor/a de Turno l Sodimac l Lo Espejo FT](https://falabella.airavirtual.com/offer/633161/detail) | Sodimac | Lo Espejo, Metropolitana, Chile | 0.4208 | 2026-12-04 |
 | [Analista senior de Seguridad de la Información](https://falabella.airavirtual.com/offer/632845/detail) | Mallplaza | Huechuraba, Metropolitana, Chile | 0.4183 | 2026-12-02 |
 | [Diseñador/a Digital](https://falabella.airavirtual.com/offer/632532/detail) | Falabella Retail | Las Condes, Metropolitana, Chile | 0.4179 | 2026-12-02 |
+| [Product Manager Alianzas y Estrategia](https://ripley.csod.com/ux/ats/careersite/4/home/requisition/32020?c=ripley) | Ripley | nan | 0.4169 | 2026-12-02 |
 | [Key Account Executive - Supermercados](https://wd3.myworkdaysite.com/recruiting/mdlz/External/job/Santiago-Chile/Key-Account-Executive---Supermercados_R-167036) | Mondelez | Santiago, Chile | 0.4139 | 2026-12-02 |
 | [Product Owner (Reemplazo Pre y Post Natal) ](https://bci.trabajando.cl/trabajo-empleo/product-owner-reemplazo-pre-y-post-natal/trabajo/6157106) | Banco Crédito e Inversiones | Las Condes, Metropolitana de Santiago | 0.4078 | 2026-12-02 |
 | [Especialista en Retail Media y Comercio Digital](https://rosen.trabajando.cl/trabajo-empleo/especialista-en-retail-media-y-comercio-digital/trabajo/6157604) | Rosen S.A | Colina, Metropolitana de Santiago | 0.4075 | 2026-12-03 |
+| [Feed Analyst](https://falabella.airavirtual.com/offer/632668/detail) | Falabella Retail | Las Condes, Metropolitana, Chile | 0.4075 | 2026-12-04 |
 | [Business Product Lead II](https://postulawalmartchile.cl/vacantes/4578903) | Walmart Chile | Huechuraba, Metropolitana | 0.4031 | 2026-12-02 |
+| [Product Owner Senior (Proyecto)](https://jobs.scotiabank.com/job/Las-Condes-Product-Owner-Senior-%28Proyecto%29-RM/608563317/) | Scotiabank | Las Condes | 0.4020 | 2026-12-02 |
 
 # About
 
