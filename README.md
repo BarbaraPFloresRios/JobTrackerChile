@@ -22,7 +22,7 @@ _Updated automatically from `data/recent_jobs.csv`._
 | [Analista Senior Pricing](https://postulawalmartchile.cl/vacantes/4581407) | Walmart Chile | Quilicura, Metropolitana | 0.4593 | 2026-12-04 |
 | [Project Manager Senior / Experiencia Cliente](https://falabella.airavirtual.com/offer/633122/detail) | Sodimac | Las Condes, Metropolitana, Chile | 0.4448 | 2026-12-04 |
 | [Online Engagement Analyst - Fintech](https://mercadolibre.eightfold.ai/careers/job/45908663) | mercadolibre | Región Metropolitana de Santiago,Chile | 0.4446 | 2026-12-04 |
-| [Product Owner Senior (Proyecto)](https://jobs.scotiabank.com/job/Las-Condes-Product-Owner-Senior-%28Proyecto%29-RM/608563317/) | Scotiabank | Las Condes | 0.4441 | 2026-12-02 |
+| [Product Owner Senior (Proyecto)](https://jobs.scotiabank.com/job/Las-Condes-Product-Owner-Senior-%28Proyecto%29-RM/608563317/) | Scotiabank | Las Condes | 0.4444 | 2026-12-02 |
 | [Shopper Marketing Manager Pacífico](https://wd3.myworkdaysite.com/recruiting/mdlz/External/job/Miraflores-Lima-Peru/Shopper-Marketing-Manager-Pacfico_R-183538) | Mondelez | Miraflores, Lima, Peru | 0.4425 | 2026-12-01 |
 | [Ejecutivo de Servicio al Cliente - Back Office (plazo fijo)](https://cencosud.csod.com/ux/ats/careersite/5/home/requisition/15614?c=cencosud) | cencosud | Santiago, REGION METROPOLITANA, CL | 0.4360 | 2026-12-01 |
 | [KAM Sellers Elite](https://falabella.airavirtual.com/offer/632533/detail) | Falabella Retail | Las Condes, Metropolitana, Chile | 0.4359 | 2026-12-01 |
