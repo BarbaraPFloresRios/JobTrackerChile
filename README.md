@@ -31,8 +31,8 @@ _Updated automatically from `data/recent_jobs.csv`._
 | [Diseñador/a Digital](https://falabella.airavirtual.com/offer/632532/detail) | Falabella Retail | Las Condes, Metropolitana, Chile | 0.4179 | 2026-12-02 |
 | [Consultor/a MakeUp - Capilar Full Time Mall Plaza Norte](https://salcobrand.trabajando.cl/trabajo-empleo/consultor-a-makeup-capilar-full-time-mall-plaza-norte/trabajo/6158938) | Salcobrand | Huechuraba, Metropolitana de Santiago | 0.4169 | 2026-12-07 |
 | [Key Account Executive - Supermercados](https://wd3.myworkdaysite.com/recruiting/mdlz/External/job/Santiago-Chile/Key-Account-Executive---Supermercados_R-167036) | Mondelez | Santiago, Chile | 0.4163 | 2026-12-02 |
+| [Product Manager Alianzas y Estrategia](https://ripley.csod.com/ux/ats/careersite/4/home/requisition/32020?c=ripley) | Ripley | nan | 0.4114 | 2026-12-02 |
 | [Product Owner (Reemplazo Pre y Post Natal) ](https://bci.trabajando.cl/trabajo-empleo/product-owner-reemplazo-pre-y-post-natal/trabajo/6157106) | Banco Crédito e Inversiones | Las Condes, Metropolitana de Santiago | 0.4078 | 2026-12-02 |
-| [Especialista en Retail Media y Comercio Digital](https://rosen.trabajando.cl/trabajo-empleo/especialista-en-retail-media-y-comercio-digital/trabajo/6157604) | Rosen S.A | Colina, Metropolitana de Santiago | 0.4075 | 2026-12-03 |
 
 # About
 
