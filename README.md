@@ -18,6 +18,7 @@ _Updated automatically from `data/recent_jobs.csv`._
 | [Account Executive Assistant](https://jobs.smartrecruiters.com/DeliveryHero/744000165316539) | PedidosYa | Santiago | 0.4718 | 2026-12-04 |
 | [Líder de Customer Intelligence](https://falabella.airavirtual.com/offer/633225/detail) | Mallplaza | Huechuraba, Metropolitana, Chile | 0.4667 | 2026-12-10 |
 | [Analista Senior Pricing](https://postulawalmartchile.cl/vacantes/4581407) | Walmart Chile | Quilicura, Metropolitana | 0.4593 | 2026-12-04 |
+| [Retail Marketing Bsoul](https://forus.trabajando.cl/trabajo-empleo/retail-marketing-bsoul/trabajo/6159928) | Bsoul | Las Condes, Metropolitana de Santiago | 0.4493 | 2026-12-10 |
 | [Project Manager Senior / Experiencia Cliente](https://falabella.airavirtual.com/offer/633122/detail) | Sodimac | Las Condes, Metropolitana, Chile | 0.4481 | 2026-12-04 |
 | [Online Engagement Analyst - Fintech](https://mercadolibre.eightfold.ai/careers/job/45908663) | mercadolibre | Región Metropolitana de Santiago,Chile | 0.4446 | 2026-12-04 |
 | [Product Manager Accesorios & Belleza](https://cencosud.csod.com/ux/ats/careersite/5/home/requisition/15661?c=cencosud) | cencosud | Santiago, REGION METROPOLITANA, CL | 0.4349 | 2026-12-04 |
@@ -28,11 +29,10 @@ _Updated automatically from `data/recent_jobs.csv`._
 | [Consultor/a MakeUp - Capilar Full Time Mall Plaza Norte](https://salcobrand.trabajando.cl/trabajo-empleo/consultor-a-makeup-capilar-full-time-mall-plaza-norte/trabajo/6158938) | Salcobrand | Huechuraba, Metropolitana de Santiago | 0.4169 | 2026-12-07 |
 | [Feed Analyst](https://falabella.airavirtual.com/offer/632668/detail) | Falabella Retail | Las Condes, Metropolitana, Chile | 0.4075 | 2026-12-04 |
 | [Makeup Artist Beauty F, Media Jornada Tarde 30 hrs 5x2 turnos rotativos, Falabella Temuco](https://falabella.airavirtual.com/offer/633690/detail) | Falabella Retail | Temuco, Araucanía, Chile | 0.4039 | 2026-12-07 |
-| [Analista de Compensaciones y Discrepancias Logísticas](https://falabella.airavirtual.com/offer/633242/detail) | Falabella Retail | Lo Espejo, Metropolitana, Chile | 0.4038 | 2026-12-04 |
+| [Analista de Compensaciones y Discrepancias Logísticas](https://falabella.airavirtual.com/offer/633242/detail) | Falabella Retail | Lo Espejo, Metropolitana, Chile | 0.4036 | 2026-12-04 |
 | [Skincare Expert Beauty F, Jornada Part Time 20hrs, Falabella Viña Mall](https://falabella.airavirtual.com/offer/633934/detail) | Falabella Retail | Viña del Mar, Valparaíso, Chile | 0.4015 | 2026-12-10 |
 | [Supervisor Centro Distribución Pudahuel (Contrato Externo)](https://cencosud.csod.com/ux/ats/careersite/5/home/requisition/15652?c=cencosud) | cencosud | Santiago, REGIÓN METROPOLITANA, CL | 0.3976 | 2026-12-04 |
 | [Supervisor/a Servicio Técnico - Coquimbo](https://www.trabajaenccu.cl/trabajo/6159056-supervisor-a-servicio-tecnico-coquimbo) | CCU | Coquimbo, Coquimbo, Chile | 0.3927 | 2026-12-07 |
-| [Ejecutivo Comercial Leasing Senior - Antofagasta](https://jobs.scotiabank.com/job/Las-Condes-Ejecutivo-Comercial-Leasing-Senior-Antofagasta-RM/608641017/) | Scotiabank | Las Condes | 0.3915 | 2026-12-04 |
 
 # About
 
