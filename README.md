@@ -28,7 +28,7 @@ _Updated automatically from `data/recent_jobs.csv`._
 | [Mid Market Account Executive, Uber for Business](https://jobs.uber.com/en/jobs/305758/) | uber | Santiago, Chile | 0.4188 | 2026-12-08 |
 | [Product Manager Farmacias \| Jumbo](https://cencosud.csod.com/ux/ats/careersite/5/home/requisition/15698?c=cencosud) | cencosud | Santiago, REGION METROPOLITANA, CL | 0.4175 | 2026-12-11 |
 | [Consultor/a MakeUp - Capilar Full Time Mall Plaza Norte](https://salcobrand.trabajando.cl/trabajo-empleo/consultor-a-makeup-capilar-full-time-mall-plaza-norte/trabajo/6158938) | Salcobrand | Huechuraba, Metropolitana de Santiago | 0.4169 | 2026-12-07 |
-| [Ejecutivo/a Empresario Pool - Osorno](https://bci.trabajando.cl/trabajo-empleo/ejecutivo-a-empresario-pool-osorno/trabajo/6159744) | Banco Crédito e Inversiones | Osorno, Los Lagos | 0.4122 | 2026-12-10 |
+| [Ejecutivo/a Empresario Pool - Osorno](https://bci.trabajando.cl/trabajo-empleo/ejecutivo-a-empresario-pool-osorno/trabajo/6159744) | Banco Crédito e Inversiones | Osorno, Los Lagos | 0.4116 | 2026-12-10 |
 | [Infrastructure Migration and Modernization GTM, Worldwide Specialists Organization](https://www.amazon.jobs/en/jobs/10625877/infrastructure-migration-and-modernization-gtm-worldwide-specialists-organization) | amazon | CL, RM, Comuna De Providencia | 0.4097 | 2026-12-11 |
 | [Counter Manager Beauty F, Full Time, Falabella Antofagasta](https://falabella.airavirtual.com/offer/634142/detail) | Falabella Retail | Antofagasta, Antofagasta, Chile | 0.4069 | 2026-12-12 |
 | [Makeup Artist Beauty F, Media Jornada Tarde 30 hrs 5x2 turnos rotativos, Falabella Temuco](https://falabella.airavirtual.com/offer/633690/detail) | Falabella Retail | Temuco, Araucanía, Chile | 0.4039 | 2026-12-07 |
