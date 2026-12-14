@@ -25,14 +25,14 @@ _Updated automatically from `data/recent_jobs.csv`._
 | [Especialista de Tráfico y Visibilidad - Cross Border Trade](https://mercadolibre.eightfold.ai/careers/job/46049471) | mercadolibre | Región Metropolitana de Santiago,Argentina | 0.4341 | 2026-12-12 |
 | [Business Analyst](https://cencosud.csod.com/ux/ats/careersite/5/home/requisition/15689?c=cencosud) | cencosud | Santiago, REGION METROPOLITANA, CL | 0.4340 | 2026-12-10 |
 | [Product Manager Junior Calzado](https://falabella.airavirtual.com/offer/634077/detail) | Tottus | Estación Central, Metropolitana, Chile | 0.4288 | 2026-12-11 |
+| [Product Manager de Negocios](https://salcobrand.trabajando.cl/trabajo-empleo/product-manager-de-negocios/trabajo/6159324) | Empresas SB | Providencia, Metropolitana de Santiago | 0.4197 | 2026-12-10 |
 | [Mid Market Account Executive, Uber for Business](https://jobs.uber.com/en/jobs/305758/) | uber | Santiago, Chile | 0.4188 | 2026-12-08 |
 | [Product Manager Farmacias \| Jumbo](https://cencosud.csod.com/ux/ats/careersite/5/home/requisition/15698?c=cencosud) | cencosud | Santiago, REGION METROPOLITANA, CL | 0.4175 | 2026-12-11 |
-| [Ejecutivo/a Empresario Pool - Osorno](https://bci.trabajando.cl/trabajo-empleo/ejecutivo-a-empresario-pool-osorno/trabajo/6159744) | Banco Crédito e Inversiones | Osorno, Los Lagos | 0.4121 | 2026-12-10 |
+| [Ejecutivo/a Empresario Pool - Osorno](https://bci.trabajando.cl/trabajo-empleo/ejecutivo-a-empresario-pool-osorno/trabajo/6159744) | Banco Crédito e Inversiones | Osorno, Los Lagos | 0.4134 | 2026-12-10 |
 | [Infrastructure Migration and Modernization GTM, Worldwide Specialists Organization](https://www.amazon.jobs/en/jobs/10625877/infrastructure-migration-and-modernization-gtm-worldwide-specialists-organization) | amazon | CL, RM, Comuna De Providencia | 0.4097 | 2026-12-11 |
+| [Supervisor/a de Picking - San Bernardo ](https://salcobrand.trabajando.cl/trabajo-empleo/supervisor-a-de-picking-san-bernardo/trabajo/6159314) | Salcobrand | San Bernardo, Metropolitana de Santiago | 0.4095 | 2026-12-10 |
 | [Counter Manager Beauty F, Full Time, Falabella Antofagasta](https://falabella.airavirtual.com/offer/634142/detail) | Falabella Retail | Antofagasta, Antofagasta, Chile | 0.4069 | 2026-12-12 |
-| [Skincare Expert Beauty F, Jornada Part Time 20hrs, Falabella Viña Mall](https://falabella.airavirtual.com/offer/633934/detail) | Falabella Retail | Viña del Mar, Valparaíso, Chile | 0.4015 | 2026-12-10 |
-| [Counter Manager Beauty F, Full Time, Falabella Temuco](https://falabella.airavirtual.com/offer/634141/detail) | Falabella Retail | Temuco, Araucanía, Chile | 0.3909 | 2026-12-12 |
-| [Supervisor/a de Picking - San Bernardo ](https://salcobrand.trabajando.cl/trabajo-empleo/supervisor-a-de-picking-san-bernardo/trabajo/6159314) | Salcobrand | San Bernardo, Metropolitana de Santiago | 0.3892 | 2026-12-10 |
+| [Director Visual \| Paris Melipilla](https://cencosud.csod.com/ux/ats/careersite/5/home/requisition/15717?c=cencosud) | cencosud | Melipilla, REGIÓN METROPOLITANA, CL | 0.4035 | 2026-12-14 |
 
 # About
 
