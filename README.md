@@ -8,7 +8,8 @@ _Updated automatically from `data/recent_jobs.csv`._
 
 | Title | Company | Location | Similarity | First Seen |
 |---|---|---|---:|---|
-| [Product Manager Ecommerce Junior](https://postulawalmartchile.cl/vacantes/4587984) | Walmart Chile | Huechuraba, Metropolitana | 0.5377 | 2026-12-15 |
+| [Product Manager Ecommerce Junior](https://postulawalmartchile.cl/vacantes/4587984) | Walmart Chile | Huechuraba, Metropolitana | 0.5507 | 2026-12-15 |
+| [Product Manager Ecommerce Junior](https://postulawalmartchile.cl/vacantes/4588009) | Walmart Chile | Huechuraba, Metropolitana | 0.5377 | 2026-12-16 |
 | [Expert de Producto - Mercado Ads](https://mercadolibre.eightfold.ai/careers/job/45872125) | mercadolibre | Región Metropolitana de Santiago,Chile | 0.5246 | 2026-12-10 |
 | [Analista Senior Marketing Cencosud Media](https://cencosud.csod.com/ux/ats/careersite/5/home/requisition/15718?c=cencosud) | cencosud | Santiago, REGION METROPOLITANA, CL | 0.5053 | 2026-12-15 |
 | [Business Analyst Producto (Data & Measurement) CencosudMedia](https://cencosud.csod.com/ux/ats/careersite/5/home/requisition/15683?c=cencosud) | cencosud | Santiago, REGION METROPOLITANA, CL | 0.4996 | 2026-12-10 |
@@ -26,13 +27,12 @@ _Updated automatically from `data/recent_jobs.csv`._
 | [Retail Marketing Bsoul](https://forus.trabajando.cl/trabajo-empleo/retail-marketing-bsoul/trabajo/6159928) | Bsoul | Las Condes, Metropolitana de Santiago | 0.4493 | 2026-12-10 |
 | [Analista de Datos - Centro Distribución](https://cencosud.csod.com/ux/ats/careersite/5/home/requisition/15695?c=cencosud) | cencosud | CL | 0.4453 | 2026-12-11 |
 | [Shopper Marketing Lead](https://wd3.myworkdaysite.com/recruiting/mdlz/External/job/Santiago-Chile/Shopper-Marketing-Lead_R-183541) | Mondelez | Santiago, Chile | 0.4394 | 2026-12-15 |
+| [Project Manager Logística Cliente](https://falabella.airavirtual.com/offer/633966/detail) | Falabella Retail | San Bernardo, Metropolitana, Chile | 0.4383 | 2026-12-16 |
 | [Especialista de Tráfico y Visibilidad - Cross Border Trade](https://mercadolibre.eightfold.ai/careers/job/46049471) | mercadolibre | Región Metropolitana de Santiago,Argentina | 0.4341 | 2026-12-12 |
 | [Business Analyst](https://cencosud.csod.com/ux/ats/careersite/5/home/requisition/15689?c=cencosud) | cencosud | Santiago, REGION METROPOLITANA, CL | 0.4340 | 2026-12-10 |
-| [Product Manager Junior Calzado](https://falabella.airavirtual.com/offer/634077/detail) | Tottus | Estación Central, Metropolitana, Chile | 0.4288 | 2026-12-11 |
+| [Product Manager Junior Calzado](https://falabella.airavirtual.com/offer/634077/detail) | Tottus | Estación Central, Metropolitana, Chile | 0.4293 | 2026-12-11 |
 | [CS&L Sr Digital Expert](https://wd3.myworkdaysite.com/recruiting/mdlz/External/job/Plant---Lima-Peru/CS-L-Sr-Digital-Expert_R-184364) | Mondelez | Plant - Lima, Peru | 0.4283 | 2026-12-15 |
 | [Analista Senior O2C \| Cobranzas & Analytics](https://cencosud.csod.com/ux/ats/careersite/5/home/requisition/15722?c=cencosud) | cencosud | Santiago, REGIÓN METROPOLITANA, CL | 0.4207 | 2026-12-15 |
-| [Product Manager Farmacias \| Jumbo](https://cencosud.csod.com/ux/ats/careersite/5/home/requisition/15698?c=cencosud) | cencosud | Santiago, REGION METROPOLITANA, CL | 0.4175 | 2026-12-11 |
-| [Data quality specialist](https://falabella.airavirtual.com/offer/634136/detail) | Mallplaza | Huechuraba, Metropolitana, Chile | 0.4169 | 2026-12-15 |
 
 # About
 
