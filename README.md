@@ -8,11 +8,11 @@ _Updated automatically from `data/recent_jobs.csv`._
 
 | Title | Company | Location | Similarity | First Seen |
 |---|---|---|---:|---|
-| [Product Manager Ecommerce Junior](https://postulawalmartchile.cl/vacantes/4587984) | Walmart Chile | Huechuraba, Metropolitana | 0.5522 | 2026-12-15 |
+| [Product Manager Ecommerce Junior](https://postulawalmartchile.cl/vacantes/4587984) | Walmart Chile | Huechuraba, Metropolitana | 0.5438 | 2026-12-15 |
 | [Product Manager Ecommerce Junior](https://postulawalmartchile.cl/vacantes/4588009) | Walmart Chile | Huechuraba, Metropolitana | 0.5377 | 2026-12-16 |
 | [Especialista de Engagement & Growth](https://mercadolibre.eightfold.ai/careers/job/46112397) | mercadolibre | Buenos Aires,Argentina; Santiago, Santiago Metropolitan Region, CL | 0.5100 | 2026-12-17 |
 | [Analista Senior Marketing Cencosud Media](https://cencosud.csod.com/ux/ats/careersite/5/home/requisition/15718?c=cencosud) | cencosud | Santiago, REGION METROPOLITANA, CL | 0.5053 | 2026-12-15 |
-| [Senior Engagement Manager, AWS Professional Services](https://www.amazon.jobs/en/jobs/10631982/senior-engagement-manager-aws-professional-services) | amazon | CL, RM, Comuna De Providencia | 0.5030 | 2026-12-17 |
+| [Senior Engagement Manager, AWS Professional Services](https://www.amazon.jobs/en/jobs/10631982/senior-engagement-manager-aws-professional-services) | amazon | CL, RM, Comuna De Providencia | 0.5020 | 2026-12-17 |
 | [Product Manager Marketing](https://smu.trabajando.cl/trabajo-empleo/product-manager-marketing/trabajo/6161567) | SMU | Las Condes, Metropolitana de Santiago | 0.4743 | 2026-12-15 |
 | [UX Designer expert](https://falabella.airavirtual.com/offer/633997/detail) | Falabella Retail | Las Condes, Metropolitana, Chile | 0.4698 | 2026-12-12 |
 | [Jefe de Experiencia de Clientes B2B](https://falabella.airavirtual.com/offer/634221/detail) | Mallplaza | Huechuraba, Metropolitana, Chile | 0.4623 | 2026-12-17 |
@@ -29,10 +29,10 @@ _Updated automatically from `data/recent_jobs.csv`._
 | [Data quality specialist](https://falabella.airavirtual.com/offer/634136/detail) | Mallplaza | Huechuraba, Metropolitana, Chile | 0.4169 | 2026-12-15 |
 | [Analista Senior de Inteligencia Competitiva - Mercado Envíos](https://mercadolibre.eightfold.ai/careers/job/46145842) | mercadolibre | Región Metropolitana de Santiago,Chile | 0.4155 | 2026-12-16 |
 | [Counter Manager Beauty F, Full Time, Falabella Antofagasta](https://falabella.airavirtual.com/offer/634142/detail) | Falabella Retail | Antofagasta, Antofagasta, Chile | 0.4069 | 2026-12-12 |
+| [Ejecutivo/a Pool Pyme - Osorno](https://bci.trabajando.cl/trabajo-empleo/ejecutivo-a-pool-pyme-osorno/trabajo/6160487) | Banco Crédito e Inversiones | Osorno, Los Lagos | 0.4052 | 2026-12-12 |
 | [Director Visual \| Paris Melipilla](https://cencosud.csod.com/ux/ats/careersite/5/home/requisition/15717?c=cencosud) | cencosud | Melipilla, REGIÓN METROPOLITANA, CL | 0.4035 | 2026-12-14 |
 | [Senior FullStack Software Engineer](https://falabella.airavirtual.com/offer/634815/detail) | Falabella Corporativo | Santiago, Metropolitana, Chile | 0.4034 | 2026-12-17 |
 | [Analista Senior de Cobranzas](https://cencosud.csod.com/ux/ats/careersite/5/home/requisition/15724?c=cencosud) | cencosud | Santiago, REGIÓN METROPOLITANA, CL | 0.3995 | 2026-12-15 |
-| [Jefe de Operaciones de Inventario y Almacenamiento \| CD Paris](https://cencosud.csod.com/ux/ats/careersite/5/home/requisition/15716?c=cencosud) | cencosud | CL | 0.3993 | 2026-12-14 |
 
 # About
 
