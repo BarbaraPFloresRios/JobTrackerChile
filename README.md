@@ -9,13 +9,13 @@ _Updated automatically from `data/recent_jobs.csv`._
 | Title | Company | Location | Similarity | First Seen |
 |---|---|---|---:|---|
 | [🚀 Performance & Media Manager \| Paris](https://cencosud.csod.com/ux/ats/careersite/5/home/requisition/15753?c=cencosud) | cencosud | Santiago, REGION METROPOLITANA, CL | 0.5552 | 2026-12-18 |
-| [Product Manager Ecommerce Junior](https://postulawalmartchile.cl/vacantes/4587984) | Walmart Chile | Huechuraba, Metropolitana | 0.5489 | 2026-12-15 |
+| [Product Manager Ecommerce Junior](https://postulawalmartchile.cl/vacantes/4587984) | Walmart Chile | Huechuraba, Metropolitana | 0.5509 | 2026-12-15 |
 | [Product Manager Ecommerce Junior](https://postulawalmartchile.cl/vacantes/4588009) | Walmart Chile | Huechuraba, Metropolitana | 0.5377 | 2026-12-16 |
 | [Especialista de Engagement & Growth](https://mercadolibre.eightfold.ai/careers/job/46112397) | mercadolibre | Buenos Aires,Argentina; Santiago, Santiago Metropolitan Region, CL | 0.5100 | 2026-12-17 |
 | [Product Specialist](https://falabella.airavirtual.com/offer/635015/detail) | Falabella Retail | Las Condes, Metropolitana, Chile | 0.5065 | 2026-12-18 |
 | [Analista Senior Marketing Cencosud Media](https://cencosud.csod.com/ux/ats/careersite/5/home/requisition/15718?c=cencosud) | cencosud | Santiago, REGION METROPOLITANA, CL | 0.5053 | 2026-12-15 |
+| [Senior Engagement Manager, AWS Professional Services](https://www.amazon.jobs/en/jobs/10631982/senior-engagement-manager-aws-professional-services) | amazon | CL, RM, Comuna De Providencia | 0.5039 | 2026-12-17 |
 | [CX Business Partner](https://postulawalmartchile.cl/vacantes/4591387) | Walmart Chile | Huechuraba, Metropolitana | 0.5031 | 2026-12-18 |
-| [Senior Engagement Manager, AWS Professional Services](https://www.amazon.jobs/en/jobs/10631982/senior-engagement-manager-aws-professional-services) | amazon | CL, RM, Comuna De Providencia | 0.5023 | 2026-12-17 |
 | [Subgerente CX BP Físico](https://postulawalmartchile.cl/vacantes/4591361) | Walmart Chile | Huechuraba, Metropolitana | 0.4933 | 2026-12-18 |
 | [Product Manager Marketing](https://smu.trabajando.cl/trabajo-empleo/product-manager-marketing/trabajo/6161567) | SMU | Las Condes, Metropolitana de Santiago | 0.4743 | 2026-12-15 |
 | [Especialista de Ciencia de Datos y Analítica - Marketplace](https://mercadolibre.eightfold.ai/careers/job/46210132) | mercadolibre | Santiago,Chile | 0.4720 | 2026-12-18 |
