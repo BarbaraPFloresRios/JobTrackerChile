@@ -14,8 +14,10 @@ _Updated automatically from `data/recent_jobs.csv`._
 | [Especialista de Engagement & Growth](https://mercadolibre.eightfold.ai/careers/job/46112397) | mercadolibre | Buenos Aires,Argentina; Santiago, Santiago Metropolitan Region, CL | 0.5100 | 2026-12-17 |
 | [Especialista Engagement](https://postulawalmartchile.cl/vacantes/4592674) | Walmart Chile | Huechuraba, Metropolitana | 0.5083 | 2026-12-21 |
 | [Product Specialist](https://falabella.airavirtual.com/offer/635015/detail) | Falabella Retail | Las Condes, Metropolitana, Chile | 0.5065 | 2026-12-18 |
-| [Senior Engagement Manager, AWS Professional Services](https://www.amazon.jobs/en/jobs/10631982/senior-engagement-manager-aws-professional-services) | amazon | CL, RM, Comuna De Providencia | 0.5043 | 2026-12-17 |
+| [Senior Engagement Manager, AWS Professional Services](https://www.amazon.jobs/en/jobs/10631982/senior-engagement-manager-aws-professional-services) | amazon | CL, RM, Comuna De Providencia | 0.5039 | 2026-12-17 |
 | [CX Business Partner](https://postulawalmartchile.cl/vacantes/4591387) | Walmart Chile | Huechuraba, Metropolitana | 0.5031 | 2026-12-18 |
+| [Junior Brand Manager - Data Analytics &amp; Insights](https://www.beiersdorf.com/career/jobs/638c31d258e10c58ee4c05b161ea25ea) | Beiersdorf S.A. | Santiago de Chile | 0.4995 | 2026-12-22 |
+| [Product Owner](https://falabella.airavirtual.com/offer/635016/detail) | Falabella Retail | Las Condes, Metropolitana, Chile | 0.4959 | 2026-12-22 |
 | [Subgerente CX BP Físico](https://postulawalmartchile.cl/vacantes/4591361) | Walmart Chile | Huechuraba, Metropolitana | 0.4933 | 2026-12-18 |
 | [Especialista de Ciencia de Datos y Analítica - Marketplace](https://mercadolibre.eightfold.ai/careers/job/46210132) | mercadolibre | Santiago,Chile | 0.4720 | 2026-12-18 |
 | [Analistas de Contract Management & Market Intelligence](https://cencosud.csod.com/ux/ats/careersite/5/home/requisition/15766?c=cencosud) | cencosud | Santiago, REGION METROPOLITANA, CL | 0.4708 | 2026-12-22 |
@@ -31,8 +33,6 @@ _Updated automatically from `data/recent_jobs.csv`._
 | [Brand Manager ](https://forus.trabajando.cl/trabajo-empleo/brand-manager/trabajo/6164012) | Forus S.A. | Las Condes, Metropolitana de Santiago | 0.4217 | 2026-12-21 |
 | [Supervisor(a) Control Caja-Recepción Retail - X Región](https://smu.trabajando.cl/trabajo-empleo/supervisor-a-control-caja-recepcion-retail-x-region/trabajo/6163260) | SMU | Puerto Montt, Los Lagos | 0.4209 | 2026-12-18 |
 | [Analista Senior de Inteligencia Competitiva - Mercado Envíos](https://mercadolibre.eightfold.ai/careers/job/46145842) | mercadolibre | Región Metropolitana de Santiago,Chile | 0.4155 | 2026-12-16 |
-| [Product Manager Productos Financieros y Retencion de clientes](https://smu.trabajando.cl/trabajo-empleo/product-manager-productos-financieros-y-retencion-de-clientes/trabajo/6163490) | SMU | Las Condes, Metropolitana de Santiago | 0.4136 | 2026-12-21 |
-| [Product Manager Jr Easy -Ferreteria](https://cencosud.csod.com/ux/ats/careersite/5/home/requisition/15761?c=cencosud) | cencosud | Santiago, REGION METROPOLITANA, CL | 0.4046 | 2026-12-22 |
 
 # About
 
