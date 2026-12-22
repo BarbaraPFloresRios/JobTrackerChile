@@ -14,7 +14,7 @@ _Updated automatically from `data/recent_jobs.csv`._
 | [Especialista de Engagement & Growth](https://mercadolibre.eightfold.ai/careers/job/46112397) | mercadolibre | Buenos Aires,Argentina; Santiago, Santiago Metropolitan Region, CL | 0.5100 | 2026-12-17 |
 | [Especialista Engagement](https://postulawalmartchile.cl/vacantes/4592674) | Walmart Chile | Huechuraba, Metropolitana | 0.5083 | 2026-12-21 |
 | [Product Specialist](https://falabella.airavirtual.com/offer/635015/detail) | Falabella Retail | Las Condes, Metropolitana, Chile | 0.5065 | 2026-12-18 |
-| [Senior Engagement Manager, AWS Professional Services](https://www.amazon.jobs/en/jobs/10631982/senior-engagement-manager-aws-professional-services) | amazon | CL, RM, Comuna De Providencia | 0.5039 | 2026-12-17 |
+| [Senior Engagement Manager, AWS Professional Services](https://www.amazon.jobs/en/jobs/10631982/senior-engagement-manager-aws-professional-services) | amazon | CL, RM, Comuna De Providencia | 0.5043 | 2026-12-17 |
 | [CX Business Partner](https://postulawalmartchile.cl/vacantes/4591387) | Walmart Chile | Huechuraba, Metropolitana | 0.5031 | 2026-12-18 |
 | [Subgerente CX BP Físico](https://postulawalmartchile.cl/vacantes/4591361) | Walmart Chile | Huechuraba, Metropolitana | 0.4933 | 2026-12-18 |
 | [Especialista de Ciencia de Datos y Analítica - Marketplace](https://mercadolibre.eightfold.ai/careers/job/46210132) | mercadolibre | Santiago,Chile | 0.4720 | 2026-12-18 |
