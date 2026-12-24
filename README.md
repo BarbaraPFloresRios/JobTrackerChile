@@ -18,6 +18,7 @@ _Updated automatically from `data/recent_jobs.csv`._
 | [Junior Brand Manager - Data Analytics &amp; Insights](https://www.beiersdorf.com/career/jobs/638c31d258e10c58ee4c05b161ea25ea) | Beiersdorf S.A. | Santiago de Chile | 0.4995 | 2026-12-22 |
 | [Product Owner](https://falabella.airavirtual.com/offer/635016/detail) | Falabella Retail | Las Condes, Metropolitana, Chile | 0.4959 | 2026-12-22 |
 | [Subgerente CX BP Físico](https://postulawalmartchile.cl/vacantes/4591361) | Walmart Chile | Huechuraba, Metropolitana | 0.4933 | 2026-12-18 |
+| [Project Manager Seller Performance](https://falabella.airavirtual.com/offer/635627/detail) | Falabella Retail | Las Condes, Metropolitana, Chile | 0.4870 | 2026-12-24 |
 | [Especialista de Ciencia de Datos y Analítica - Marketplace](https://mercadolibre.eightfold.ai/careers/job/46210132) | mercadolibre | Santiago,Chile | 0.4720 | 2026-12-18 |
 | [Analistas de Contract Management & Market Intelligence](https://cencosud.csod.com/ux/ats/careersite/5/home/requisition/15766?c=cencosud) | cencosud | Santiago, REGION METROPOLITANA, CL | 0.4708 | 2026-12-22 |
 | [Líder de Lifecycle](https://postulawalmartchile.cl/vacantes/4592696) | Walmart Chile | Huechuraba, Metropolitana | 0.4700 | 2026-12-21 |
@@ -32,7 +33,6 @@ _Updated automatically from `data/recent_jobs.csv`._
 | [Paid Media Senior](https://falabella.airavirtual.com/offer/635021/detail) | Seguros Falabella | Las Condes, Metropolitana, Chile | 0.4262 | 2026-12-23 |
 | [Brand Manager ](https://forus.trabajando.cl/trabajo-empleo/brand-manager/trabajo/6164012) | Forus S.A. | Las Condes, Metropolitana de Santiago | 0.4217 | 2026-12-21 |
 | [Supervisor(a) Control Caja-Recepción Retail - X Región](https://smu.trabajando.cl/trabajo-empleo/supervisor-a-control-caja-recepcion-retail-x-region/trabajo/6163260) | SMU | Puerto Montt, Los Lagos | 0.4209 | 2026-12-18 |
-| [Product Manager Productos Financieros y Retencion de clientes](https://smu.trabajando.cl/trabajo-empleo/product-manager-productos-financieros-y-retencion-de-clientes/trabajo/6163490) | SMU | Las Condes, Metropolitana de Santiago | 0.4136 | 2026-12-21 |
 
 # About
 
