@@ -1,4 +1,28 @@
 title,company,location,semantic_similarity,first_seen_date,url
+Ingeniero Continuidad Operacional Senior,Walmart Chile,"Huechuraba, Metropolitana",0.462,2026-12-24,https://postulawalmartchile.cl/vacantes/4594803
+Project Manager Revenue Management,Falabella Retail,"Las Condes, Metropolitana, Chile",0.4352,2026-12-24,https://falabella.airavirtual.com/offer/635176/detail
+Product Manager Reclamos y Solicitudes,Banco Falabella,"Las Condes, Metropolitana, Chile",0.4324,2026-12-24,https://falabella.airavirtual.com/offer/635281/detail
+Category Manager,Falabella Retail,"Las Condes, Metropolitana, Chile",0.4103,2026-12-24,https://falabella.airavirtual.com/offer/635376/detail
+Jefe/a de Alianzas,Banco Falabella,"Las Condes, Metropolitana, Chile",0.3909,2026-12-24,https://falabella.airavirtual.com/offer/635278/detail
+Coordinador de Visual Calama,cencosud,"Calama, REGIÓN DE ANTOFAGASTA, CL",0.373,2026-12-24,https://cencosud.csod.com/ux/ats/careersite/5/home/requisition/15785?c=cencosud
+"Supervisor/a de Operaciones, Turno Tarde, LOF 1",Falabella Retail,"San Bernardo, Metropolitana, Chile",0.3725,2026-12-24,https://falabella.airavirtual.com/offer/635502/detail
+Laboratorista Molina- Vendimia Temporada VSPT,CCU,"Molina, Maule, Chile",0.3639,2026-12-24,https://www.trabajaenccu.cl/trabajo/6165006-laboratorista-molina-vendimia-temporada-vspt
+Ejecutivo/a Premier - La Dehesa,Banco Crédito e Inversiones,"Lo Barnechea, Metropolitana de Santiago",0.3397,2026-12-24,https://bci.trabajando.cl/trabajo-empleo/ejecutivo-a-premier-la-dehesa/trabajo/6164965
+Supervisor de Servicios - Renca,PF Alimentos,"Renca, Metropolitana de Santiago",0.3388,2026-12-24,https://pf.trabajando.cl/trabajo-empleo/supervisor-de-servicios-renca/trabajo/6165101
+FPA Lead,Falabella Corporativo,"Las Condes, Metropolitana, Chile",0.3319,2026-12-24,https://falabella.airavirtual.com/offer/635504/detail
+Auditor/a Interno - Corredora de Seguros,Banco Crédito e Inversiones,"Santiago, Metropolitana de Santiago",0.3268,2026-12-24,https://bci.trabajando.cl/trabajo-empleo/auditor-a-interno-corredora-de-seguros/trabajo/6165097
+GenAI Engineer,Falabella Corporativo,"Santiago, Metropolitana, Chile",0.3245,2026-12-24,https://falabella.airavirtual.com/offer/635298/detail
+"Supervisor De Prevención De Perdidas, FT, Pudahuel",Tottus,"Pudahuel, Metropolitana, Chile",0.3169,2026-12-24,https://falabella.airavirtual.com/offer/632838/detail
+Operativo/a Tienda FT42hrs Sodimac La Portada Antofagasta,Sodimac,"Antofagasta, Antofagasta, Chile",0.311,2026-12-24,https://falabella.airavirtual.com/offer/635659/detail
+Ejecutivo/a Empresario Transaccional - La Serena (Reemplazo pre y post natal),Banco Crédito e Inversiones,"La Serena, Coquimbo",0.3107,2026-12-24,https://bci.trabajando.cl/trabajo-empleo/ejecutivo-a-empresario-transaccional-la-serena-reemplazo-pre-y-post-natal/trabajo/6164988
+Asistente Servicio al Cliente y Ventas PT25 5x2 HC Vallenar,Sodimac,"Vallenar, Atacama, Chile",0.3082,2026-12-24,https://falabella.airavirtual.com/offer/635652/detail
+Asist. Servicio al Cliente PT25 5x2 Hc Copiapó Cordillera,Sodimac,"Copiapó, Atacama, Chile",0.3016,2026-12-24,https://falabella.airavirtual.com/offer/635657/detail
+Técnico en Mantenimiento - Easy La Dehesa,cencosud,"Santiago, REGIÓN METROPOLITANA, CL",0.2834,2026-12-24,https://cencosud.csod.com/ux/ats/careersite/5/home/requisition/15786?c=cencosud
+Técnico en Mantenimiento - Easy Cerrillos,cencosud,"Santiago, REGIÓN METROPOLITANA, CL",0.2714,2026-12-24,https://cencosud.csod.com/ux/ats/careersite/5/home/requisition/15787?c=cencosud
+Electromecánico de Enología Vendimia 2027 en Isla de Maipo.,VSPT,"Isla de Maipo, Metropolitana de Santiago, Chile",0.2678,2026-12-24,https://www.trabajaenccu.cl/trabajo/6164997-electromecanico-de-enologia-vendimia-2027-en-isla-de-maipo
+Operativo Tienda / SODIMAC La Serena/Jornada Part Time 25hrs,Sodimac,"La Serena, Coquimbo, Chile",0.2667,2026-12-24,https://falabella.airavirtual.com/offer/630058/detail
+Software Engineer III,Ripley,,0.2601,2026-12-24,https://ripley.csod.com/ux/ats/careersite/4/home/requisition/37260?c=ripley
+Analista Reportería y Datos,Ripley,,0.2097,2026-12-24,https://ripley.csod.com/ux/ats/careersite/4/home/requisition/37422?c=ripley
 Senior Product Owner,Falabella Retail,"Las Condes, Metropolitana, Chile",0.5069,2026-12-23,https://falabella.airavirtual.com/offer/635030/detail
 Especialista Sr Acquisition,Walmart Chile,"Huechuraba, Metropolitana",0.5021,2026-12-23,https://postulawalmartchile.cl/vacantes/4594558
 Product Manager - Licores,cencosud,"Santiago, REGION METROPOLITANA, CL",0.4683,2026-12-23,https://cencosud.csod.com/ux/ats/careersite/5/home/requisition/15777?c=cencosud
@@ -118,10 +142,10 @@ Supervisor Control de Calidad,Medcell,"Pudahuel, Metropolitana de Santiago",0.35
 Líder de Proyectos Corporativo,Falabella Corporativo,"Las Condes, Metropolitana, Chile",0.3544,2026-12-21,https://falabella.airavirtual.com/offer/635265/detail
 Asistente de Probador / Media Jornada Tarde 30 Hrs. 5x2 / Falabella Ahumada,Falabella Retail,"Santiago, Metropolitana, Chile",0.3529,2026-12-21,https://falabella.airavirtual.com/offer/635003/detail
 Coordinador Comercial - Traiguén,abc,"Traiguén, La Araucanía",0.3512,2026-12-21,https://abcdin.trabajando.cl/trabajo-empleo/coordinador-comercial-traiguen/trabajo/6163695
-Ejecutivo de Venta Producto Financiero,Ripley,,0.3496,2026-12-21,https://ripley.csod.com/ux/ats/careersite/4/home/requisition/36033?c=ripley
 Despachador/a Recetario Magistral,Salcobrand,"Ñuñoa, Metropolitana de Santiago",0.3495,2026-12-21,https://salcobrand.trabajando.cl/trabajo-empleo/despachador-a-recetario-magistral/trabajo/6163662
 Guardia de Seguridad con OS10 / Full Time 42 Hrs. 5x2 L/S / Falabella Expo Grecia,Falabella Retail,"Peñalolén, Metropolitana, Chile",0.3484,2026-12-21,https://falabella.airavirtual.com/offer/634997/detail
 Asistente Comercial - CE Macul,Banco Crédito e Inversiones,"Macul, Metropolitana de Santiago",0.3484,2026-12-21,https://bci.trabajando.cl/trabajo-empleo/asistente-comercial-ce-macul/trabajo/6163501
+Ejecutivo de Venta Producto Financiero,Ripley,,0.3462,2026-12-21,https://ripley.csod.com/ux/ats/careersite/4/home/requisition/36033?c=ripley
 Analista de Mejora Continua y Procesos | Planificación Finanzas Corporativas,cencosud,"Santiago, REGION METROPOLITANA, CL",0.3443,2026-12-21,https://cencosud.csod.com/ux/ats/careersite/5/home/requisition/15758?c=cencosud
 Operador/a de Labores Generales Temporada - Sotaquí,CCU,"Ovalle, Coquimbo, Chile",0.3421,2026-12-21,https://www.trabajaenccu.cl/trabajo/6164020-operador-a-de-labores-generales-temporada-sotaqui
 Asistente de Probador / Part Time S/D 20 Hrs. / Falabella Ahumada,Falabella Retail,"Santiago, Metropolitana, Chile",0.3401,2026-12-21,https://falabella.airavirtual.com/offer/634999/detail
@@ -158,8 +182,8 @@ Químico(a) Farmacéutico(a) Full Time - Copiapó,Salcobrand,"Copiapó, Atacama"
 Jefe de Tienda Tricot para todo Chile ,Tricot S.A.,"Santiago, Metropolitana de Santiago",0.2946,2026-12-21,https://tricot.trabajando.cl/trabajo-empleo/jefe-de-tienda-tricot-para-todo-chile/trabajo/6163545
 "Jefe de departamento Operacional, Fulltime, Sodimac Copiapó",Sodimac,"Copiapó, Atacama, Chile",0.2942,2026-12-21,https://falabella.airavirtual.com/offer/635293/detail
 Jefe de Servicios Logísticos - San Bernardo (Proyecto),Salcobrand,"San Bernardo, Metropolitana de Santiago",0.2935,2026-12-21,https://salcobrand.trabajando.cl/trabajo-empleo/jefe-de-servicios-logisticos-san-bernardo-proyecto/trabajo/6163653
+Químico(a) Farmacéutico(a) Full Time - La Florida,Salcobrand,"La Florida, Metropolitana de Santiago",0.2934,2026-12-21,https://salcobrand.trabajando.cl/trabajo-empleo/quimico-a-farmaceutico-a-full-time-la-florida/trabajo/6163746
 Ejecutivo/a Pool Pyme - Regional Metro Norte,Banco Crédito e Inversiones,"Providencia, Metropolitana de Santiago",0.2931,2026-12-21,https://bci.trabajando.cl/trabajo-empleo/ejecutivo-a-pool-pyme-regional-metro-norte/trabajo/6163818
-Químico(a) Farmacéutico(a) Full Time - La Florida,Salcobrand,"La Florida, Metropolitana de Santiago",0.2929,2026-12-21,https://salcobrand.trabajando.cl/trabajo-empleo/quimico-a-farmaceutico-a-full-time-la-florida/trabajo/6163746
 Jefe/a de CRM,Salcobrand,"Providencia, Metropolitana de Santiago",0.2914,2026-12-21,https://salcobrand.trabajando.cl/trabajo-empleo/jefe-a-de-crm/trabajo/6163673
 Ejecutivo/a Pool BP - V Región (Plan Verano) ,Banco Crédito e Inversiones,"Valparaíso, Valparaíso",0.2872,2026-12-21,https://bci.trabajando.cl/trabajo-empleo/ejecutivo-a-pool-bp-v-region-plan-verano/trabajo/6164009
 Jefe/a de Almacenamiento y Reposición - San Bernardo (Proyecto),Salcobrand,"San Bernardo, Metropolitana de Santiago",0.2854,2026-12-21,https://salcobrand.trabajando.cl/trabajo-empleo/jefe-a-de-almacenamiento-y-reposicion-san-bernardo-proyecto/trabajo/6163651
@@ -200,11 +224,11 @@ Especialista de Ciencia de Datos y Analítica - Marketplace,mercadolibre,"Santia
 Supervisor(a) Control Caja-Recepción Retail - X Región,SMU,"Puerto Montt, Los Lagos",0.4209,2026-12-18,https://smu.trabajando.cl/trabajo-empleo/supervisor-a-control-caja-recepcion-retail-x-region/trabajo/6163260
 PFL_MAT_8419_EJECUTIVO PERSONAS,Santander,LA SERENA,0.4044,2026-12-18,https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/LA-SERENA/PFL-MAT-8419-EJECUTIVO-PERSONAS_Req1641542
 Senior FullStack Software Engineer,Falabella Corporativo,"Santiago, Metropolitana, Chile",0.4035,2026-12-18,https://falabella.airavirtual.com/offer/634816/detail
-"Dimensionador/a, Sodimac Mall Plaza El Trébol, PT25 horas",Sodimac,"Talcahuano, Bíobío, Chile",0.3981,2026-12-18,https://falabella.airavirtual.com/offer/629394/detail
-"Dimensionador/a, Mall Plaza el Trebol PT20 horas.",Sodimac,"Talcahuano, Bíobío, Chile",0.3972,2026-12-18,https://falabella.airavirtual.com/offer/629395/detail
+"Dimensionador/a, Sodimac Mall Plaza El Trébol, PT25 horas",Sodimac,"Talcahuano, Bíobío, Chile",0.3973,2026-12-18,https://falabella.airavirtual.com/offer/629394/detail
+"Dimensionador/a, Mall Plaza el Trebol PT20 horas.",Sodimac,"Talcahuano, Bíobío, Chile",0.3968,2026-12-18,https://falabella.airavirtual.com/offer/629395/detail
 Client Relationship Manager Growth - Commercial Banking - IB,Scotiabank,Las Condes,0.3953,2026-12-18,https://jobs.scotiabank.com/job/Las-Condes-Client-Relationship-Manager-Growth-Commercial-Banking-IB-RM/609122917/
 Controller de adquisiciones,Sodimac,"Las Condes, Metropolitana, Chile",0.379,2026-12-18,https://falabella.airavirtual.com/offer/634771/detail
-Operativo Tienda Sodimac El Bosque Part Time 20hrs,Sodimac,"El Bosque, Metropolitana, Chile",0.3784,2026-12-18,https://falabella.airavirtual.com/offer/634979/detail
+Operativo Tienda Sodimac El Bosque Part Time 20hrs,Sodimac,"El Bosque, Metropolitana, Chile",0.3731,2026-12-18,https://falabella.airavirtual.com/offer/634979/detail
 Ejecutivo/a Diseñador Productos y Servicios Operacionales Senior,Banco Crédito e Inversiones,"Santiago, Metropolitana de Santiago",0.3714,2026-12-18,https://bci.trabajando.cl/trabajo-empleo/ejecutivo-a-disenador-productos-y-servicios-operacionales-senior/trabajo/6163374
 Ejecutivo/a Empresario Transaccional - Temuco,Banco Crédito e Inversiones,"Temuco, La Araucanía",0.3677,2026-12-18,https://bci.trabajando.cl/trabajo-empleo/ejecutivo-a-empresario-transaccional-temuco/trabajo/6163318
 "Apoyo Evento Especial Falabella Market F, Full Time, Cachagua",Falabella Retail,"Zapallar, Valparaíso, Chile",0.3662,2026-12-18,https://falabella.airavirtual.com/offer/635140/detail
@@ -223,7 +247,7 @@ Técnico eléctrico (pleno) - TALCA,PF Alimentos,"Talca, Maule",0.3367,2026-12-
 Jefe/a de Formación y Educación,Mallplaza,"Huechuraba, Metropolitana, Chile",0.3365,2026-12-18,https://falabella.airavirtual.com/offer/634862/detail
 "Ejecutivo/a Integral, PT Sab y Dom, CMR Plaza Vespucio",Banco Falabella,"Santiago, Metropolitana, Chile",0.3348,2026-12-18,https://falabella.airavirtual.com/offer/634849/detail
 "Encargado/a de Ventas, FT, Mango Los Dominicos",Falabella Retail,"Las Condes, Metropolitana, Chile",0.3346,2026-12-18,https://falabella.airavirtual.com/offer/634806/detail
-Operativo Tienda Sodimac Chicureo Part Time 20hrs,Sodimac,"Colina, Metropolitana, Chile",0.329,2026-12-18,https://falabella.airavirtual.com/offer/634972/detail
+Operativo Tienda Sodimac Chicureo Part Time 20hrs,Sodimac,"Colina, Metropolitana, Chile",0.3305,2026-12-18,https://falabella.airavirtual.com/offer/634972/detail
 "Dimensionador/a, Full Time 42hrs, Homecenter Antofagasta",Sodimac,"Antofagasta, Antofagasta, Chile",0.3275,2026-12-18,https://falabella.airavirtual.com/offer/626300/detail
 Jefe de Tienda - Graneros,abc,"Graneros, Lib. Gral. Bdo. O'Higgins",0.3273,2026-12-18,https://abcdin.trabajando.cl/trabajo-empleo/jefe-de-tienda-graneros/trabajo/6163180
 Ingeniero/a de Inteligencia de Medios y Digital - Las Condes,CCU,"Las Condes, Metropolitana de Santiago, Chile",0.3234,2026-12-18,https://www.trabajaenccu.cl/trabajo/6163134-ingeniero-a-de-inteligencia-de-medios-y-digital-las-condes
@@ -256,9 +280,9 @@ Operativo Tienda/ Jornada Part Time20 horas/Sodimac Maipú,Sodimac,"Maipú, Metr
 Secretario/a de Gerencia Arica (reemplazo enero),Coca-Cola Embonor,"Arica, Arica y Parinacota",0.2926,2026-12-18,https://embonor.trabajando.cl/trabajo-empleo/secretario-a-de-gerencia-arica-reemplazo-enero/trabajo/6163230
 Jefe de Tienda - Yungay,abc,"Yungay, Ñuble",0.2894,2026-12-18,https://abcdin.trabajando.cl/trabajo-empleo/jefe-de-tienda-yungay/trabajo/6163024
 Operativo Tienda/Jornada Part Time25 horas/ Sodimac Valdivia,Sodimac,"Valdivia, Los Ríos, Chile",0.2894,2026-12-18,https://falabella.airavirtual.com/offer/634969/detail
-Operativo Prevención Pérdida Tienda SODIMAC Tobalaba/FT42hrs,Sodimac,"Puente Alto, Metropolitana, Chile",0.2863,2026-12-18,https://falabella.airavirtual.com/offer/634987/detail
 "Asistente Post Venta Clientes Call Center, FT42Hrs, Sodimac",Sodimac,"Las Condes, Metropolitana, Chile",0.2832,2026-12-18,https://falabella.airavirtual.com/offer/634993/detail
 "Encargado/a de Bodega Electro, PT S/D 20 hrs,  Falabella Punta Arenas",Falabella Retail,"Punta Arenas, Magallanes y Antártica Chilena, Chile",0.2819,2026-12-18,https://falabella.airavirtual.com/offer/634808/detail
+Operativo Prevención Pérdida Tienda SODIMAC Tobalaba/FT42hrs,Sodimac,"Puente Alto, Metropolitana, Chile",0.279,2026-12-18,https://falabella.airavirtual.com/offer/634987/detail
 "Operativo Tienda, HC 57 Copiapó, Jornada FT42hrs",Sodimac,"Copiapó, Atacama, Chile",0.2764,2026-12-18,https://falabella.airavirtual.com/offer/634977/detail
 Operativo Tienda /Jornada Full Time 42 horas/ Talca Colin,Sodimac,"Talca, Maule, Chile",0.2727,2026-12-18,https://falabella.airavirtual.com/offer/634970/detail
 Gestor/a de Seguros Corporativos,Rosen S.A,"Colina, Metropolitana de Santiago",0.2681,2026-12-18,https://rosen.trabajando.cl/trabajo-empleo/gestor-a-de-seguros-corporativos/trabajo/6163394
@@ -270,60 +294,3 @@ Operativo/a Prevención Pérdida FT42hrs Sodimac Copiapó,Sodimac,"Copiapó, Ata
 Ejecutivo/a de Venta Empresas Junior Sodimac Chicureo,Sodimac,"Colina, Metropolitana, Chile",0.2434,2026-12-18,https://falabella.airavirtual.com/offer/634989/detail
 Asesor/a Bienestar Vitaminas y Suplementos Multifunción - Valparaíso ,Salcobrand,"Valparaíso, Valparaíso",0.2337,2026-12-18,https://salcobrand.trabajando.cl/trabajo-empleo/asesor-a-bienestar-vitaminas-y-suplementos-multifuncion-valparaiso/trabajo/6163051
 Jefe/a de Real Estate y Gestión Inmobiliaria,Rosen S.A,"Colina, Metropolitana de Santiago",0.2315,2026-12-18,https://rosen.trabajando.cl/trabajo-empleo/jefe-a-de-real-estate-y-gestion-inmobiliaria/trabajo/6163401
-Especialista de Engagement & Growth,mercadolibre,"Buenos Aires,Argentina; Santiago, Santiago Metropolitan Region, CL",0.51,2026-12-17,https://mercadolibre.eightfold.ai/careers/job/46112397
-"Senior Engagement Manager, AWS Professional Services",amazon,"CL, RM, Comuna De Providencia",0.5043,2026-12-17,https://www.amazon.jobs/en/jobs/10631982/senior-engagement-manager-aws-professional-services
-Jefe de Experiencia de Clientes B2B,Mallplaza,"Huechuraba, Metropolitana, Chile",0.4623,2026-12-17,https://falabella.airavirtual.com/offer/634221/detail
-Gerente de Estrategia en Campañas Comerciales y Promociones - Markteplace,mercadolibre,"Región Metropolitana de Santiago,Chile",0.4548,2026-12-17,https://mercadolibre.eightfold.ai/careers/job/46180023
-Desarrollador FullStack F Retail,Falabella Corporativo,"Santiago, Metropolitana, Chile",0.4251,2026-12-17,https://falabella.airavirtual.com/offer/634653/detail
-Senior FullStack Software Engineer,Falabella Corporativo,"Santiago, Metropolitana, Chile",0.4034,2026-12-17,https://falabella.airavirtual.com/offer/634815/detail
-"Makeup Artist Beauty F, Jornada Part Time 20 hrs, Falabella Costanera",Falabella Retail,"Providencia, Metropolitana, Chile",0.3723,2026-12-17,https://falabella.airavirtual.com/offer/635004/detail
-Coordinador Venta Empresa - Easy San Bernardo,cencosud,"Santiago, REGIÓN METROPOLITANA, CL",0.3652,2026-12-17,https://cencosud.csod.com/ux/ats/careersite/5/home/requisition/15746?c=cencosud
-Auditor(a) - Relator(a) de Calidad e Inocuidad Alimentaria (Terreno) - Angol,SMU,"Angol, La Araucanía",0.3552,2026-12-17,https://smu.trabajando.cl/trabajo-empleo/auditor-a-relator-a-de-calidad-e-inocuidad-alimentaria-terreno-angol/trabajo/6162770
-Senior DevOps Engineer,Falabella Corporativo,"Santiago, Metropolitana, Chile",0.3546,2026-12-17,https://falabella.airavirtual.com/offer/634444/detail
-Supervisor/a Seguridad,SMU,"Santiago, Metropolitana de Santiago",0.354,2026-12-17,https://smu.trabajando.cl/trabajo-empleo/supervisor-a-seguridad/trabajo/6162421
-Ejecutivo de Servicios - Antofagasta,Banco de Chile,"Antofagasta, Antofagasta",0.3529,2026-12-17,https://bancodechile.trabajando.cl/trabajo-empleo/ejecutivo-de-servicios-antofagasta/trabajo/6162696
-Jefe de Ventas PK (FIN DE SEMANA)- Paris Viña del Mar,cencosud,"Viña Del Mar, REGIÓN DE VALPARAÍSO, CL",0.3527,2026-12-17,https://cencosud.csod.com/ux/ats/careersite/5/home/requisition/15743?c=cencosud
-Ejecutivo/a Empresario Relacional - Macul (Reemplazo),Banco Crédito e Inversiones,"Macul, Metropolitana de Santiago",0.3454,2026-12-17,https://bci.trabajando.cl/trabajo-empleo/ejecutivo-a-empresario-relacional-macul-reemplazo/trabajo/6162577
-Operador/a de Labores Generales Temporada - Ovalle,CPCH,"Ovalle, Coquimbo, Chile",0.3453,2026-12-17,https://www.trabajaenccu.cl/trabajo/6162790-operador-a-de-labores-generales-temporada-ovalle
-Site Reliability Engineer,Falabella Corporativo,"Santiago, Metropolitana, Chile",0.3451,2026-12-17,https://falabella.airavirtual.com/offer/634445/detail
-Diseñador de Comunicaciones Internas (Concepción),Coca-Cola Embonor,"Concepción, Biobío",0.3416,2026-12-17,https://embonor.trabajando.cl/trabajo-empleo/disenador-de-comunicaciones-internas-concepcion/trabajo/6162660
-"Implementation Lead, Uber for Business Chile",uber,"Santiago, Chile",0.3361,2026-12-17,https://jobs.uber.com/en/jobs/300808/
-"Analista de Existencias, Full Time, Mall Plaza Trébol",Sodimac,"Talcahuano, Bíobío, Chile",0.3359,2026-12-17,https://falabella.airavirtual.com/offer/634811/detail
-DevOps Engineer,Falabella Corporativo,"Santiago, Metropolitana, Chile",0.3316,2026-12-17,https://falabella.airavirtual.com/offer/634442/detail
-Product Manager Comex & Factoring (Reemplazo Pre y Post Natal),Scotiabank,Las Condes,0.3284,2026-12-17,https://jobs.scotiabank.com/job/Las-Condes-Product-Manager-Comex-&-Factoring-%28Reemplazo-Pre-y-Post-Natal%29-RM/609099617/
-Ejecutivo/a Integral - Macul,Banco Crédito e Inversiones,"Macul, Metropolitana de Santiago",0.3283,2026-12-17,https://bci.trabajando.cl/trabajo-empleo/ejecutivo-a-integral-macul/trabajo/6162581
-Planogramador/a,SMU,"Ñuñoa, Metropolitana de Santiago",0.3264,2026-12-17,https://smu.trabajando.cl/trabajo-empleo/planogramador-a/trabajo/6162416
-Operario Multifuncional /logística (turno noche),PF Alimentos,"Copiapó, Atacama",0.3237,2026-12-17,https://pf.trabajando.cl/trabajo-empleo/operario-multifuncional-logistica-turno-noche/trabajo/6162891
-Product Owner,Ripley,,0.3237,2026-12-17,https://ripley.csod.com/ux/ats/careersite/4/home/requisition/38290?c=ripley
-Jefe de Medios,Tenpo,Las Condes,0.3237,2026-12-17,https://tenpo.teamtailor.com/jobs/8905356-jefe-de-medios
-"Supervisor/a de Seguridad, FT, Tienda Falabella Linares l Turno 5x2 rotativo",Falabella Retail,"Linares, Maule, Chile",0.3187,2026-12-17,https://falabella.airavirtual.com/offer/634807/detail
-"Supervisor/a de Cajas, PT 25 hrs, Sodimac Chillan",Sodimac,"Chillán, Ñuble, Chile",0.3126,2026-12-17,https://falabella.airavirtual.com/offer/632830/detail
-Líder QA (Presencial),SMU,"Las Condes, Metropolitana de Santiago",0.3121,2026-12-17,https://smu.trabajando.cl/trabajo-empleo/lider-qa-presencial/trabajo/6162955
-"Ejecutivo/a Banca Telefónica, 36 hrs, Remoto Banco Falabella",Banco Falabella,"Santiago, Metropolitana, Chile",0.3112,2026-12-17,https://falabella.airavirtual.com/offer/634485/detail
-Coordinador/a de Mantenimiento Correctivo | Santiago,Santander,SANTIAGO,0.3101,2026-12-17,https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/SANTIAGO/Coordinador-a-de-Mantenimiento-Correctivo---Santiago_Req1642327
-Coordinador(a) de Operaciones Retail   Casa Matriz,Casaideas,"Santiago, Metropolitana de Santiago",0.3073,2026-12-17,https://casaideas.trabajando.cl/trabajo-empleo/coordinador-a-de-operaciones-retail-casa-matriz/trabajo/6162710
-Operativo Tienda HC Chicureo Jornada PT20,Sodimac,"Colina, Metropolitana, Chile",0.304,2026-12-17,https://falabella.airavirtual.com/offer/630710/detail
-Asistente Servicio al Cliente y Ventas Tienda/PT25 Linares,Sodimac,"Linares, Maule, Chile",0.3014,2026-12-17,https://falabella.airavirtual.com/offer/634907/detail
-Ejecutivo/a Pool BP - Concepción ,Banco Crédito e Inversiones,"Concepción, Biobío",0.2975,2026-12-17,https://bci.trabajando.cl/trabajo-empleo/ejecutivo-a-pool-bp-concepcion/trabajo/6162578
-Analista de Reclutamiento y Selección - Huechuraba,Cantabria,"Huechuraba, Metropolitana de Santiago",0.2918,2026-12-17,https://carozzi.trabajando.cl/trabajo-empleo/analista-de-reclutamiento-y-seleccion-huechuraba/trabajo/6162608
-Head Smart Maintenance | Santiago,Santander,SANTIAGO,0.2918,2026-12-17,https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/SANTIAGO/Head-Smart-Maintenance---Santiago_Req1642323
-Ejecutivo/a Integral - Puerto Montt Alto ,Banco Crédito e Inversiones,"Puerto Montt, Los Lagos",0.291,2026-12-17,https://bci.trabajando.cl/trabajo-empleo/ejecutivo-a-integral-puerto-montt-alto/trabajo/6162580
-Smart Maintenance Systems & Data Lead | Santiago,Santander,SANTIAGO,0.2894,2026-12-17,https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/SANTIAGO/Smart-Maintenance-Systems---Data-Lead---Santiago_Req1642328
-Líder Diseño UX/UI,SMU,"Las Condes, Metropolitana de Santiago",0.289,2026-12-17,https://smu.trabajando.cl/trabajo-empleo/lider-diseno-ux-ui/trabajo/6162569
-Ejecutivo de Venta Prod. Finan. JP Temp.,Ripley,,0.2858,2026-12-17,https://ripley.csod.com/ux/ats/careersite/4/home/requisition/38322?c=ripley
-Supervisor/a de Valores PT20 Tottus Balmaceda La Serena,Tottus,"La Serena, Coquimbo, Chile",0.2858,2026-12-17,https://falabella.airavirtual.com/offer/627987/detail
-Operativo Implem. Comer.  SHC Copiapó Cordillera/FT42hrs,Sodimac,"Copiapó, Atacama, Chile",0.2855,2026-12-17,https://falabella.airavirtual.com/offer/634984/detail
-Quimico Farmacéutico Part Time (20 hrs) - Jumbo El Llano,cencosud,CL,0.2837,2026-12-17,https://cencosud.csod.com/ux/ats/careersite/5/home/requisition/15742?c=cencosud
-DIMENSIONADOR/SODIMAC La Serena/ Jornada PT 20horas,Sodimac,"La Serena, Coquimbo, Chile",0.2826,2026-12-17,https://falabella.airavirtual.com/offer/630059/detail
-Ingeniero/a seguridad TI Senior,SMU,"Providencia, Metropolitana de Santiago",0.2816,2026-12-17,https://smu.trabajando.cl/trabajo-empleo/ingeniero-a-seguridad-ti-senior/trabajo/6162919
-Ingeniero/a Infraestructura y servicios,SMU,"Providencia, Metropolitana de Santiago",0.2749,2026-12-17,https://smu.trabajando.cl/trabajo-empleo/ingeniero-a-infraestructura-y-servicios/trabajo/6162923
-Operativo Tienda / SODIMAC La Serena /Jornada FT42hrs,Sodimac,"La Serena, Coquimbo, Chile",0.2728,2026-12-17,https://falabella.airavirtual.com/offer/630064/detail
-DIMENSIONADOR/SODIMAC La Serena / Jornada 25 horas semanales,Sodimac,"La Serena, Coquimbo, Chile",0.2712,2026-12-17,https://falabella.airavirtual.com/offer/630060/detail
-Ejecutivo/a Banquero Preferencial Mas P3,Banco Crédito e Inversiones,"Las Condes, Metropolitana de Santiago",0.2711,2026-12-17,https://bci.trabajando.cl/trabajo-empleo/ejecutivo-a-banquero-preferencial-mas-p3/trabajo/6162579
-Gestor Protección de Datos (Reemplazo Pre y Post Natal),Banco Crédito e Inversiones,"Las Condes, Metropolitana de Santiago",0.271,2026-12-17,https://bci.trabajando.cl/trabajo-empleo/gestor-proteccion-de-datos-reemplazo-pre-y-post-natal/trabajo/6162661
-Operario/a de Calidad - Talcahuano,Rosen S.A,"Talcahuano, Biobío",0.2693,2026-12-17,https://rosen.trabajando.cl/trabajo-empleo/operario-a-de-calidad-talcahuano/trabajo/6162640
-Ejecutivo/a Banca Premium - San Damián (Las Condes),Scotiabank,Las Condes,0.2568,2026-12-17,https://jobs.scotiabank.com/job/Las-Condes-Ejecutivoa-Banca-Premium-San-Dami%C3%A1n-%28Las-Condes%29-RM/609059017/
-Operativo Prevención Pérdida Full Time Sodimac Las Condes,Sodimac,"Las Condes, Metropolitana, Chile",0.2549,2026-12-17,https://falabella.airavirtual.com/offer/634906/detail
-Asistente de Ventas PK 20HRS - AllSaints Alto Las Condes,cencosud,"Santiago, REGION METROPOLITANA, CL",0.2435,2026-12-17,https://cencosud.csod.com/ux/ats/careersite/5/home/requisition/15741?c=cencosud
-Experto Prevención de Riesgos (Proyecto) - Talca,PF Alimentos,"Talca, Maule",0.2295,2026-12-17,https://pf.trabajando.cl/trabajo-empleo/experto-prevencion-de-riesgos-proyecto-talca/trabajo/6162519
-Packaging Specialist,Nestlé,Graneros,0.2228,2026-12-17,https://jobdetails.nestle.com/job/Graneros-Packaging-Specialist-2880000/1467486433/
