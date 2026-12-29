@@ -8,6 +8,7 @@ _Updated automatically from `data/recent_jobs.csv`._
 
 | Title | Company | Location | Similarity | First Seen |
 |---|---|---|---:|---|
+| [Product Manager Ecommerce](https://falabella.airavirtual.com/offer/635478/detail) | Tottus | Santiago, Metropolitana, Chile | 0.5324 | 2026-12-29 |
 | [Senior Product Owner](https://falabella.airavirtual.com/offer/635030/detail) | Falabella Retail | Las Condes, Metropolitana, Chile | 0.5069 | 2026-12-23 |
 | [Especialista Sr Acquisition](https://postulawalmartchile.cl/vacantes/4594558) | Walmart Chile | Huechuraba, Metropolitana | 0.5021 | 2026-12-23 |
 | [Product Manager Frutas & Verduras 🛒💚](https://cencosud.csod.com/ux/ats/careersite/5/home/requisition/15801?c=cencosud) | cencosud | Santiago, REGION METROPOLITANA, CL | 0.4920 | 2026-12-28 |
@@ -21,18 +22,17 @@ _Updated automatically from `data/recent_jobs.csv`._
 | [Product Manager Reclamos y Solicitudes](https://falabella.airavirtual.com/offer/635281/detail) | Banco Falabella | Las Condes, Metropolitana, Chile | 0.4324 | 2026-12-24 |
 | [Paid Media Senior](https://falabella.airavirtual.com/offer/635021/detail) | Seguros Falabella | Las Condes, Metropolitana, Chile | 0.4262 | 2026-12-23 |
 | [Category Manager](https://falabella.airavirtual.com/offer/635376/detail) | Falabella Retail | Las Condes, Metropolitana, Chile | 0.4103 | 2026-12-24 |
+| [Diseñador Gráfico - Huechuraba](https://pf.trabajando.cl/trabajo-empleo/disenador-grafico-huechuraba/trabajo/6166339) | PF Alimentos | Huechuraba, Metropolitana de Santiago | 0.4093 | 2026-12-29 |
 | [Technical Lead](https://falabella.airavirtual.com/offer/635297/detail) | Falabella Corporativo | Santiago, Metropolitana, Chile | 0.4077 | 2026-12-24 |
 | [Product Manager Marketing Belleza](https://ripley.csod.com/ux/ats/careersite/4/home/requisition/36438?c=ripley) | Ripley | nan | 0.4044 | 2026-12-23 |
 | [Ejecutivo Banca Personas - Antofagasta ](https://bancodechile.trabajando.cl/trabajo-empleo/ejecutivo-banca-personas-antofagasta/trabajo/6165688) | Banco de Chile | Antofagasta, Antofagasta | 0.3972 | 2026-12-28 |
+| [Data Analyst](https://falabella.airavirtual.com/offer/635924/detail) | Banco Falabella | Las Condes, Metropolitana, Chile | 0.3970 | 2026-12-29 |
 | [Supervisor/a de Cajas, FT 42Hrs, Falabella Antofagasta](https://falabella.airavirtual.com/offer/636104/detail) | Falabella Retail | Antofagasta, Antofagasta, Chile | 0.3959 | 2026-12-29 |
 | [Back End Software Engeneer](https://falabella.airavirtual.com/offer/635685/detail) | Seguros Falabella | Las Condes, Metropolitana, Chile | 0.3917 | 2026-12-28 |
 | [Jefe/a de Alianzas](https://falabella.airavirtual.com/offer/635278/detail) | Banco Falabella | Las Condes, Metropolitana, Chile | 0.3909 | 2026-12-24 |
 | [Back End Software Engeneer](https://falabella.airavirtual.com/offer/635684/detail) | Seguros Falabella | Las Condes, Metropolitana, Chile | 0.3893 | 2026-12-28 |
 | [Back End Software Engeneer](https://falabella.airavirtual.com/offer/635686/detail) | Seguros Falabella | Las Condes, Metropolitana, Chile | 0.3887 | 2026-12-28 |
-| [Supervisor/a de Seguridad Transporte - Turno Tarde/Noche](https://salcobrand.trabajando.cl/trabajo-empleo/supervisor-a-de-seguridad-transporte-turno-tarde-noche/trabajo/6164684) | Empresas SB | Santiago, Metropolitana de Santiago | 0.3871 | 2026-12-23 |
-| [Jefe de Ventas - Paris Arica](https://cencosud.csod.com/ux/ats/careersite/5/home/requisition/15808?c=cencosud) | cencosud | Arica, REGIÓN DE ARICA Y PARINACOTA, CL | 0.3866 | 2026-12-29 |
-| [Ejecutivo soporte semisenior](https://pf.trabajando.cl/trabajo-empleo/ejecutivo-soporte-semisenior/trabajo/6164445) | PF Alimentos | Talca, Maule | 0.3846 | 2026-12-23 |
-| [Planogramador Beauty F](https://falabella.airavirtual.com/offer/634666/detail) | Falabella Retail | Santiago, Metropolitana, Chile | 0.3810 | 2026-12-28 |
+| [Asistente de Ventas PT 30 HRS \| JJO \| Vespucio](https://cencosud.csod.com/ux/ats/careersite/5/home/requisition/15816?c=cencosud) | cencosud | Santiago, REGIÓN METROPOLITANA, CL | 0.3876 | 2026-12-29 |
 
 # About
 
