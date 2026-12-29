@@ -15,6 +15,7 @@ _Updated automatically from `data/recent_jobs.csv`._
 | [Product Manager - Licores](https://cencosud.csod.com/ux/ats/careersite/5/home/requisition/15777?c=cencosud) | cencosud | Santiago, REGION METROPOLITANA, CL | 0.4683 | 2026-12-23 |
 | [Lider Partnerships](https://postulawalmartchile.cl/vacantes/4594521) | Walmart Chile | Huechuraba, Metropolitana | 0.4664 | 2026-12-23 |
 | [Ingeniero Continuidad Operacional Senior](https://postulawalmartchile.cl/vacantes/4594803) | Walmart Chile | Huechuraba, Metropolitana | 0.4620 | 2026-12-24 |
+| [Asistente de Visual, FT 42 Hrs, Falabella Puerto Montt](https://falabella.airavirtual.com/offer/635489/detail) | Falabella Retail | Puerto Montt, Los Lagos, Chile | 0.4603 | 2026-12-29 |
 | [Senior Delivery Consultant - Security, ProServe, Global ProServe Security LATAM](https://www.amazon.jobs/en/jobs/10637835/senior-delivery-consultant-security-proserve-global-proserve-security-latam) | amazon | CL, RM, Comuna De Providencia | 0.4477 | 2026-12-28 |
 | [Project Manager Revenue Management](https://falabella.airavirtual.com/offer/635176/detail) | Falabella Retail | Las Condes, Metropolitana, Chile | 0.4352 | 2026-12-24 |
 | [Product Manager Reclamos y Solicitudes](https://falabella.airavirtual.com/offer/635281/detail) | Banco Falabella | Las Condes, Metropolitana, Chile | 0.4324 | 2026-12-24 |
@@ -23,16 +24,15 @@ _Updated automatically from `data/recent_jobs.csv`._
 | [Technical Lead](https://falabella.airavirtual.com/offer/635297/detail) | Falabella Corporativo | Santiago, Metropolitana, Chile | 0.4077 | 2026-12-24 |
 | [Product Manager Marketing Belleza](https://ripley.csod.com/ux/ats/careersite/4/home/requisition/36438?c=ripley) | Ripley | nan | 0.4044 | 2026-12-23 |
 | [Ejecutivo Banca Personas - Antofagasta ](https://bancodechile.trabajando.cl/trabajo-empleo/ejecutivo-banca-personas-antofagasta/trabajo/6165688) | Banco de Chile | Antofagasta, Antofagasta | 0.3972 | 2026-12-28 |
+| [Supervisor/a de Cajas, FT 42Hrs, Falabella Antofagasta](https://falabella.airavirtual.com/offer/636104/detail) | Falabella Retail | Antofagasta, Antofagasta, Chile | 0.3959 | 2026-12-29 |
 | [Back End Software Engeneer](https://falabella.airavirtual.com/offer/635685/detail) | Seguros Falabella | Las Condes, Metropolitana, Chile | 0.3917 | 2026-12-28 |
 | [Jefe/a de Alianzas](https://falabella.airavirtual.com/offer/635278/detail) | Banco Falabella | Las Condes, Metropolitana, Chile | 0.3909 | 2026-12-24 |
 | [Back End Software Engeneer](https://falabella.airavirtual.com/offer/635684/detail) | Seguros Falabella | Las Condes, Metropolitana, Chile | 0.3893 | 2026-12-28 |
 | [Back End Software Engeneer](https://falabella.airavirtual.com/offer/635686/detail) | Seguros Falabella | Las Condes, Metropolitana, Chile | 0.3887 | 2026-12-28 |
 | [Supervisor/a de Seguridad Transporte - Turno Tarde/Noche](https://salcobrand.trabajando.cl/trabajo-empleo/supervisor-a-de-seguridad-transporte-turno-tarde-noche/trabajo/6164684) | Empresas SB | Santiago, Metropolitana de Santiago | 0.3871 | 2026-12-23 |
+| [Jefe de Ventas - Paris Arica](https://cencosud.csod.com/ux/ats/careersite/5/home/requisition/15808?c=cencosud) | cencosud | Arica, REGIÓN DE ARICA Y PARINACOTA, CL | 0.3866 | 2026-12-29 |
 | [Ejecutivo soporte semisenior](https://pf.trabajando.cl/trabajo-empleo/ejecutivo-soporte-semisenior/trabajo/6164445) | PF Alimentos | Talca, Maule | 0.3846 | 2026-12-23 |
 | [Planogramador Beauty F](https://falabella.airavirtual.com/offer/634666/detail) | Falabella Retail | Santiago, Metropolitana, Chile | 0.3810 | 2026-12-28 |
-| [Product Manager Calzado](https://falabella.airavirtual.com/offer/635375/detail) | Falabella Retail | Las Condes, Metropolitana, Chile | 0.3799 | 2026-12-28 |
-| [Digitador/a Recetario Magistral](https://salcobrand.trabajando.cl/trabajo-empleo/digitador-a-recetario-magistral/trabajo/6165627) | Salcobrand | Ñuñoa, Metropolitana de Santiago | 0.3796 | 2026-12-28 |
-| [Software Architect](https://falabella.airavirtual.com/offer/635812/detail) | Falabella Corporativo | Santiago, Metropolitana, Chile | 0.3780 | 2026-12-28 |
 
 # About
 
