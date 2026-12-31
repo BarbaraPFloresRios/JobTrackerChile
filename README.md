@@ -14,7 +14,7 @@ _Updated automatically from `data/recent_jobs.csv`._
 | [Senior Product Owner](https://falabella.airavirtual.com/offer/636193/detail) | Falabella Retail | Las Condes, Metropolitana, Chile | 0.5096 | 2026-12-30 |
 | [Product Manager Frutas & Verduras 🛒💚](https://cencosud.csod.com/ux/ats/careersite/5/home/requisition/15801?c=cencosud) | cencosud | Santiago, REGION METROPOLITANA, CL | 0.4920 | 2026-12-28 |
 | [Product Manager Partnership](https://cencosud.csod.com/ux/ats/careersite/5/home/requisition/15821?c=cencosud) | cencosud | Santiago, REGION METROPOLITANA, CL | 0.4698 | 2026-12-30 |
-| [Account Executive \| Zona Norte](https://jobs.smartrecruiters.com/DeliveryHero/744000169391093) | PedidosYa | Viña del Mar | 0.4612 | 2026-12-30 |
+| [Account Executive \| Zona Norte](https://jobs.smartrecruiters.com/DeliveryHero/744000169391093) | PedidosYa | Viña del Mar | 0.4645 | 2026-12-30 |
 | [Asistente de Visual, FT 42 Hrs, Falabella Puerto Montt](https://falabella.airavirtual.com/offer/635489/detail) | Falabella Retail | Puerto Montt, Los Lagos, Chile | 0.4603 | 2026-12-29 |
 | [Content & Performance Manager Easy](https://cencosud.csod.com/ux/ats/careersite/5/home/requisition/15823?c=cencosud) | cencosud | Santiago, REGION METROPOLITANA, CL | 0.4591 | 2026-12-30 |
 | [Ejecutivo Comercial de Inmuebles  - Marketplace](https://mercadolibre.eightfold.ai/careers/job/46451001) | mercadolibre | Región Metropolitana de Santiago,Chile | 0.4555 | 2026-12-30 |
@@ -30,9 +30,9 @@ _Updated automatically from `data/recent_jobs.csv`._
 | [Data Analyst](https://falabella.airavirtual.com/offer/635924/detail) | Banco Falabella | Las Condes, Metropolitana, Chile | 0.3970 | 2026-12-29 |
 | [Supervisor/a de Cajas, FT 42Hrs, Falabella Antofagasta](https://falabella.airavirtual.com/offer/636104/detail) | Falabella Retail | Antofagasta, Antofagasta, Chile | 0.3959 | 2026-12-29 |
 | [Category Manager Vestuario](https://falabella.airavirtual.com/offer/635977/detail) | Tottus | Santiago, Metropolitana, Chile | 0.3950 | 2026-12-30 |
+| [Jefe de Eventos y Auspicios](https://entel.trabajando.cl/trabajo-empleo/jefe-de-eventos-y-auspicios/trabajo/6167242) | Entel | Santiago, Metropolitana de Santiago | 0.3927 | 2026-12-31 |
 | [Analista Senior Compensaciones](https://falabella.airavirtual.com/offer/635485/detail) | Falabella Corporativo | Las Condes, Metropolitana, Chile | 0.3925 | 2026-12-30 |
 | [Back End Software Engeneer](https://falabella.airavirtual.com/offer/635685/detail) | Seguros Falabella | Las Condes, Metropolitana, Chile | 0.3917 | 2026-12-28 |
-| [Product Manager Emporio La Rosa - Huechuraba](https://carozzi.trabajando.cl/trabajo-empleo/product-manager-emporio-la-rosa-huechuraba/trabajo/6166761) | Emporio La Rosa | Huechuraba, Metropolitana de Santiago | 0.3908 | 2026-12-30 |
 
 # About
 
