@@ -14,7 +14,7 @@ _Updated automatically from `data/recent_jobs.csv`._
 | [Senior Product Owner](https://falabella.airavirtual.com/offer/636193/detail) | Falabella Retail | Las Condes, Metropolitana, Chile | 0.5096 | 2026-12-30 |
 | [Product Manager Frutas & Verduras 🛒💚](https://cencosud.csod.com/ux/ats/careersite/5/home/requisition/15801?c=cencosud) | cencosud | Santiago, REGION METROPOLITANA, CL | 0.4920 | 2026-12-28 |
 | [Product Manager Partnership](https://cencosud.csod.com/ux/ats/careersite/5/home/requisition/15821?c=cencosud) | cencosud | Santiago, REGION METROPOLITANA, CL | 0.4698 | 2026-12-30 |
-| [Account Executive \| Zona Norte](https://jobs.smartrecruiters.com/DeliveryHero/744000169391093) | PedidosYa | Viña del Mar | 0.4609 | 2026-12-30 |
+| [Account Executive \| Zona Norte](https://jobs.smartrecruiters.com/DeliveryHero/744000169391093) | PedidosYa | Viña del Mar | 0.4613 | 2026-12-30 |
 | [Asistente de Visual, FT 42 Hrs, Falabella Puerto Montt](https://falabella.airavirtual.com/offer/635489/detail) | Falabella Retail | Puerto Montt, Los Lagos, Chile | 0.4603 | 2026-12-29 |
 | [Content & Performance Manager Easy](https://cencosud.csod.com/ux/ats/careersite/5/home/requisition/15823?c=cencosud) | cencosud | Santiago, REGION METROPOLITANA, CL | 0.4591 | 2026-12-30 |
 | [Ejecutivo Comercial de Inmuebles  - Marketplace](https://mercadolibre.eightfold.ai/careers/job/46451001) | mercadolibre | Región Metropolitana de Santiago,Chile | 0.4555 | 2026-12-30 |
