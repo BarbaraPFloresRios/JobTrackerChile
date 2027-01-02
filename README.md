@@ -14,11 +14,12 @@ _Updated automatically from `data/recent_jobs.csv`._
 | [Senior Product Owner](https://falabella.airavirtual.com/offer/636193/detail) | Falabella Retail | Las Condes, Metropolitana, Chile | 0.5096 | 2026-12-30 |
 | [Product Manager Frutas & Verduras 🛒💚](https://cencosud.csod.com/ux/ats/careersite/5/home/requisition/15801?c=cencosud) | cencosud | Santiago, REGION METROPOLITANA, CL | 0.4920 | 2026-12-28 |
 | [Product Manager Partnership](https://cencosud.csod.com/ux/ats/careersite/5/home/requisition/15821?c=cencosud) | cencosud | Santiago, REGION METROPOLITANA, CL | 0.4698 | 2026-12-30 |
-| [Account Executive \| Zona Norte](https://jobs.smartrecruiters.com/DeliveryHero/744000169391093) | PedidosYa | Viña del Mar | 0.4646 | 2026-12-30 |
+| [Account Executive \| Zona Norte](https://jobs.smartrecruiters.com/DeliveryHero/744000169391093) | PedidosYa | Viña del Mar | 0.4618 | 2026-12-30 |
 | [Asistente de Visual, FT 42 Hrs, Falabella Puerto Montt](https://falabella.airavirtual.com/offer/635489/detail) | Falabella Retail | Puerto Montt, Los Lagos, Chile | 0.4603 | 2026-12-29 |
 | [Content & Performance Manager Easy](https://cencosud.csod.com/ux/ats/careersite/5/home/requisition/15823?c=cencosud) | cencosud | Santiago, REGION METROPOLITANA, CL | 0.4591 | 2026-12-30 |
 | [Ejecutivo Comercial de Inmuebles  - Marketplace](https://mercadolibre.eightfold.ai/careers/job/46451001) | mercadolibre | Región Metropolitana de Santiago,Chile | 0.4555 | 2026-12-30 |
 | [Senior Delivery Consultant - Security, ProServe, Global ProServe Security LATAM](https://www.amazon.jobs/en/jobs/10637835/senior-delivery-consultant-security-proserve-global-proserve-security-latam) | amazon | CL, RM, Comuna De Providencia | 0.4477 | 2026-12-28 |
+| [Digital Media Trainee Winnership](https://www.beiersdorf.com/career/jobs/eca4ac1c2c03820cc1ec0f3bd4150833) | Beiersdorf S.A. | Santiago de Chile | 0.4431 | 2027-01-02 |
 | [Account Executive \| Zona Norte](https://jobs.smartrecruiters.com/DeliveryHero/744000169406921) | PedidosYa | Viña del Mar | 0.4418 | 2026-12-30 |
 | [Brand Business Leader](https://careers.loreal.com/en/job/santiago/brand-business-leader/3456/48206366336) | L'Oréal | Santiago, Santiago Metropolitan | 0.4337 | 2026-12-30 |
 | [Analista senior de Seguridad de la Información](https://falabella.airavirtual.com/offer/636375/detail) | Mallplaza | Huechuraba, Metropolitana, Chile | 0.4215 | 2026-12-31 |
@@ -32,7 +33,6 @@ _Updated automatically from `data/recent_jobs.csv`._
 | [Category Manager Vestuario](https://falabella.airavirtual.com/offer/635977/detail) | Tottus | Santiago, Metropolitana, Chile | 0.3950 | 2026-12-30 |
 | [Jefe de Eventos y Auspicios](https://entel.trabajando.cl/trabajo-empleo/jefe-de-eventos-y-auspicios/trabajo/6167242) | Entel | Santiago, Metropolitana de Santiago | 0.3927 | 2026-12-31 |
 | [Analista Senior Compensaciones](https://falabella.airavirtual.com/offer/635485/detail) | Falabella Corporativo | Las Condes, Metropolitana, Chile | 0.3925 | 2026-12-30 |
-| [Back End Software Engeneer](https://falabella.airavirtual.com/offer/635685/detail) | Seguros Falabella | Las Condes, Metropolitana, Chile | 0.3917 | 2026-12-28 |
 
 # About
 
